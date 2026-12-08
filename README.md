@@ -16,14 +16,6 @@ O projeto apresenta uma interface moderna e responsiva, com navegação adaptáv
 - **Como funciona:** apresentação visual das etapas do serviço.
 - **Rodapé:** links de navegação e ícones de redes sociais.
 
-## Tecnologias utilizadas
-
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap Icons
-- Google Fonts (Poppins)
-
 ## Recursos técnicos
 
 - Manipulação do DOM com JavaScript.
@@ -33,6 +25,14 @@ O projeto apresenta uma interface moderna e responsiva, com navegação adaptáv
 - Transições e transformações CSS.
 - Menu mobile com controle de abertura e fechamento.
 - Efeito de cabeçalho dinâmico conforme a rolagem.
+
+## Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap Icons
+- Google Fonts (Poppins)
 
 ## Como executar
 
@@ -57,3 +57,21 @@ start index.html
 ```
 
 Não é necessário instalar dependências ou configurar um servidor local. O projeto pode ser executado diretamente pelo navegador.
+
+## Demonstração do projeto
+
+<img width="1882" height="871" alt="image" src="https://github.com/user-attachments/assets/5a9a55bd-7287-41ac-be0f-79be43f4c850" />
+
+<img width="1882" height="892" alt="image" src="https://github.com/user-attachments/assets/6b6675a3-11ed-49fd-94c6-bb87d9178bc1" />
+
+<img width="1887" height="787" alt="image" src="https://github.com/user-attachments/assets/9578f726-d3a6-42e9-8f71-fdfca70da07b" />
+
+<img width="1877" height="727" alt="image" src="https://github.com/user-attachments/assets/df57d9f3-21bb-4302-91ad-2cd1fccc52b5" />
+
+<img width="1877" height="903" alt="image" src="https://github.com/user-attachments/assets/b80f0052-5897-4c8e-a95a-25d2a46555cd" />
+
+<img width="1888" height="271" alt="image" src="https://github.com/user-attachments/assets/fbcc01d8-43c7-47e3-85cd-b22add413e8e" />
+
+
+
+
