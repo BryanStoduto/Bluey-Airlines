@@ -1,4 +1,4 @@
-# Bluey Airlines — Site de Viagens Responsivo
+# Bluey Airlines
 
 Site institucional desenvolvido para uma companhia aérea fictícia, com foco na apresentação de destinos, hospedagens, serviços e canais de atendimento.
 
@@ -34,19 +34,26 @@ O projeto apresenta uma interface moderna e responsiva, com navegação adaptáv
 - Menu mobile com controle de abertura e fechamento.
 - Efeito de cabeçalho dinâmico conforme a rolagem.
 
-## Execução
+## Como executar
 
-1. Clone este repositório:
-2. 
+**1. Abra o CMD (Prompt de Comando).**
+
+**2. Clone o repositório:**
+
 ```bash
-git clone https://github.com/BryanStoduto/Bluey-Airlines.git
+git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
 ```
 
-2. Acesse a pasta do projeto.
-3. Abra o arquivo `index.html` no navegador.
+**3. Acesse a pasta do projeto:**
 
-Não é necessário instalar dependências ou configurar um servidor para visualizar a página.
+```bash
+cd Bluey-Airlines
+```
 
-## Objetivo
+**5. Abra o arquivo `index.html` no navegador padrão:**
 
-Projeto desenvolvido com o objetivo de praticar e aprimorar conhecimentos em desenvolvimento front-end, estruturação de páginas com HTML, estilização com CSS, responsividade e interatividade com JavaScript.
+```bash
+start index.html
+```
+
+Não é necessário instalar dependências ou configurar um servidor local. O projeto pode ser executado diretamente pelo navegador.
