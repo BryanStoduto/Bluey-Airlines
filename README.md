@@ -41,7 +41,7 @@ O projeto apresenta uma interface moderna e responsiva, com navegação adaptáv
 **2. Clone o repositório:**
 
 ```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git clone https://github.com/BryanStoduto/Bluey-Airlines.git
 ```
 
 **3. Acesse a pasta do projeto:**
